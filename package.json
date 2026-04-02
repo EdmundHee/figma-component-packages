@@ -17,7 +17,8 @@
   ],
   "scripts": {
     "dev": "vite",
-    "build": "vite build && vue-tsc --emitDeclarationOnly --declaration --outDir dist",
+    "build": "vite build && vue-tsc --project tsconfig.build.json",
+    "test": "vitest run",
     "typecheck": "vue-tsc --noEmit"
   },
   "peerDependencies": {
