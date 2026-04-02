@@ -1,0 +1,40 @@
+{
+  "name": "component-package",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./preset": "./src/tailwind.preset.ts"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "src/tailwind.preset.ts"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vue-tsc --emitDeclarationOnly --declaration --outDir dist",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "peerDependencies": {
+    "vue": "^3.3.0",
+    "tailwindcss": "^3.4.0"
+  },
+  "devDependencies": {
+    "vue": "^3.5.0",
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0",
+    "@vitejs/plugin-vue": "^5.2.0",
+    "vue-tsc": "^2.2.0",
+    "tailwindcss": "^3.4.0",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "vitest": "^3.0.0",
+    "@vue/test-utils": "^2.4.0",
+    "jsdom": "^25.0.0"
+  }
+}
